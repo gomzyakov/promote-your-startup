@@ -107,6 +107,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | [microstartups.co](https://www.microstartups.co/) | Discover trending micro-startups today |
 | [Museum of Modern Beta](http://momb.socio-kybernetics.net/about) |   |
 | [Netted](https://www.netted.net/contact-us/) |   |
+| [NewLaunch](https://newlaunch.app/) | Launch platform |
 | [Next Big Product](http://nextbigproduct.net/product-submission/) |   |
 | [Next Big What](http://nextbigwhat.com/) |   |
 | [nextbigwhat.com](https://www.nextbigwhat.com) | Discover great products |
