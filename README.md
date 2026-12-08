@@ -48,6 +48,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | [Capterra](http://www.capterra.com/vendors/sign-up) |   |
 | [CloudBook](http://www.cloudbook.net/directories/product-services/product-company-search.php) |   |
 | [Cnet](https://upload.cnet.com/) |   |
+| [CodeTrendy](https://codetrendy.com/) | Directory of new startups, dev tools and online products |
 | [Collaborizm](https://www.collaborizm.com) |   |
 | [Crazy About Startups](http://www.crazyaboutstartups.com/index.php/share-your-startup-form) |   |
 | [CrozDesk](https://vendor.crozdesk.com/user/signup) |   |
