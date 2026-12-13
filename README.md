@@ -175,6 +175,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | [startupstash.com](http://startupstash.com) | Curated resources and tools for startups |
 | [startuptabs.com](http://www.startuptabs.com) | Startup discovery engine |
 | [State of Tech](http://stateoftech.net/advertise?submit-an-app-for-review) |   |
+| [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools/submit) | Free, reviewed AI tools directory; free submission |
 | [Stumbleupon](http://www.stumbleupon.com/submit) |   |
 | [Tabscape](https://www.tapscape.com/) |   |
 | [Tech Crunch](https://techcrunch.com/got-a-tip/) |   |
