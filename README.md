@@ -8,6 +8,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | ---- | ----- |
 | [10words](https://10words.io) |   |
 | [Addictive Tips](http://www.addictivetips.com/) |   |
+| [Agent Index](https://aiagentindex.com/get-listed/) | Directory of AI agents, agent tools, MCP servers and public APIs; paid places |
 | [AI Collection](https://www.thataicollection.com/) |   |
 | [All My Faves](http://www.allmyfaves.com/) |   |
 | [All Startups](http://www.allstartups.info/Startups/Submit) |   |
@@ -90,6 +91,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | [Indie Hackers](https://www.indiehackers.com/) |   |
 | [Indie Hackers](https://www.indiehackers.com/products) | Launch platform |
 | [IndieBiz](https://www.reddit.com/r/indiebiz/) | Subreddit |
+| [itjustclicked](https://itjustclicked.com/get-listed) | Shortlists of software, AI tools, agencies and services by the kind of buyer they suit; paid places |
 | [Killer Startups](http://killerstartups.com/submit-startup/) |   |
 | [killerstartups.com](http://www.killerstartups.com) | Where internet entrepreneurs are the stars |
 | [LadyBusiness](https://www.reddit.com/r/ladybusiness/) | Subreddit |
@@ -99,6 +101,7 @@ If you have want to add a link or improve some descriptions, feel free to open a
 | [Launching Next](http://www.launchingnext.com/submit/) |   |
 | [launchingnext.com](https://www.launchingnext.com) | New startups and ideas |
 | [launchlister.com](https://launchlister.com) | See the day's hottest product launches |
+| [Lister](https://www.lister.ai/companies) | Top 10 rankings of AI tools, SaaS and agencies; paid places |
 | [Loop](https://app.loopinput.com/) |   |
 | [MakeUseOf](http://www.makeuseof.com/about/) |   |
 | [Maqtoob](https://maqtoob.com/submit-a-tool) |   |
